@@ -1,0 +1,56 @@
+# Unity caches, recovery data, and per-user settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Local test kits, build outputs, design sources, and deployment notes
+/.codex_tmp/
+/.utmp/
+/.codex/
+/.agents/
+/[Bb]uild/
+/[Bb]uilds/
+/Deliverables/
+/ModelSources/
+/Maintenance Activity Management - Flow 5*
+/Docs/ARIMMS_Real_Data_Integration_Handoff.md
+/TempAssembly.dll
+*.apk
+*.aab
+*.unitypackage
+*.log
+*.symbols.zip
+*.stacktrace
+
+# Generated IDE state
+/.idea/
+/.vs/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+*.user
+*.suo
+*.userprefs
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local credentials, private config, and signing material
+.env
+.env.*
+!.env.example
+.npmrc
+.upmconfig.toml
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key

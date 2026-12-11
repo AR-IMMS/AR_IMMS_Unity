@@ -1,0 +1,39 @@
+services:
+  sample-agent:
+    image: python:3.12-alpine
+    command: ["python", "/demo/sample_exporter.py"]
+    volumes:
+      - ./sample_exporter.py:/demo/sample_exporter.py:ro
+      - ../../Assets/Data/GrafanaSamples/server_metrics_data.json:/demo/sample.json:ro
+    expose: ["8000"]
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:latest
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol/config.yaml:ro
+    depends_on: [sample-agent]
+    expose: ["8889"]
+
+  prometheus:
+    image: prom/prometheus:latest
+    command: ["--config.file=/etc/prometheus/prometheus.yml"]
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on: [otel-collector]
+    ports:
+      - "127.0.0.1:9090:9090"
+
+  grafana:
+    image: grafana/grafana:latest
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set GRAFANA_ADMIN_PASSWORD in .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - ./grafana-datasource.yaml:/etc/grafana/provisioning/datasources/sample.yaml:ro
+      - ./grafana-dashboards.yaml:/etc/grafana/provisioning/dashboards/sample.yaml:ro
+      - ./server-node-sample-dashboard.json:/var/lib/grafana/dashboards/server-node-sample.json:ro
+    depends_on: [prometheus]
+    ports:
+      - "127.0.0.1:3000:3000"

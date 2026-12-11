@@ -1,0 +1,45 @@
+{
+  "title": "Datacenter server health",
+  "type": "table",
+  "targets": [
+    { "refId": "A", "format": "table", "datasource": { "uid": "REPLACE_WITH_REAL_UID" } }
+  ],
+  "fieldConfig": {
+    "defaults": {},
+    "overrides": [
+      {
+        "matcher": { "id": "byName", "options": "cpu_percent" },
+        "properties": [
+          { "id": "unit", "value": "percent" },
+          { "id": "thresholds", "value": { "mode": "absolute", "steps": [
+            { "color": "green", "value": null },
+            { "color": "orange", "value": 85 },
+            { "color": "red", "value": 95 }
+          ] } }
+        ]
+      },
+      {
+        "matcher": { "id": "byName", "options": "memory_percent" },
+        "properties": [
+          { "id": "unit", "value": "percent" },
+          { "id": "thresholds", "value": { "mode": "absolute", "steps": [
+            { "color": "green", "value": null },
+            { "color": "orange", "value": 85 },
+            { "color": "red", "value": 95 }
+          ] } }
+        ]
+      },
+      {
+        "matcher": { "id": "byName", "options": "temperature_c" },
+        "properties": [
+          { "id": "unit", "value": "celsius" },
+          { "id": "thresholds", "value": { "mode": "absolute", "steps": [
+            { "color": "green", "value": null },
+            { "color": "orange", "value": 70 },
+            { "color": "red", "value": 80 }
+          ] } }
+        ]
+      }
+    ]
+  }
+}

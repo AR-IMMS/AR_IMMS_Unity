@@ -1,0 +1,27 @@
+* text=auto
+
+# Unity serialized text and source use consistent line endings across workstations.
+*.cs text eol=lf
+*.cginc text eol=lf
+*.shader text eol=lf
+*.shadergraph text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.meta text eol=lf
+*.mat text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+
+# Treat imported media and native libraries as binary.
+*.fbx binary
+*.blend binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.ttf binary
+*.dll binary
+*.aar binary

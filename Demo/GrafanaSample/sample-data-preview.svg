@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680">
+<rect width="1120" height="680" fill="#101820"/>
+<text x="40" y="48" fill="#dce9ef" font-family="Arial,sans-serif" font-size="25" font-weight="700">SERVER TELEMETRY / SAMPLE PREVIEW</text>
+<text x="40" y="76" fill="#87a3b0" font-family="Arial,sans-serif" font-size="13">Synthetic saved readings • native Unity trend input • not a screenshot of Grafana</text>
+<line x1="40" y1="98" x2="1080" y2="98" stroke="#2c414b"/>
+<rect x="40" y="124" width="333" height="476" rx="10" fill="#18252e" stroke="#314550"/>
+    <text x="60" y="160" fill="#dce9ef" font-family="Arial,sans-serif" font-size="22" font-weight="700">node-01</text>
+    <text x="60" y="184" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="13">worker-01</text>
+    <rect x="265" y="141" width="88" height="28" rx="14" fill="#7ed9b3" fill-opacity="0.15"/>
+    <text x="309" y="160" fill="#7ed9b3" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">HEALTHY</text><text x="60" y="222" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">CPU</text>
+      <text x="353" y="222" fill="#69b6ff" font-family="Arial,sans-serif" font-size="17" text-anchor="end">32%</text>
+      <line x1="60" y1="290" x2="353" y2="290" stroke="#30424c"/><polyline fill="none" stroke="#69b6ff" stroke-width="2.5" points="60.0,271.6 86.5,270.9 113.0,270.6 139.5,270.6 166.0,271.0 192.5,271.8 219.0,272.6 245.5,273.2 272.0,273.5 298.5,273.4 325.0,272.8 351.5,272.0"/><text x="60" y="342" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">MEMORY</text>
+      <text x="353" y="342" fill="#7ed9b3" font-family="Arial,sans-serif" font-size="17" text-anchor="end">54%</text>
+      <line x1="60" y1="410" x2="353" y2="410" stroke="#30424c"/><polyline fill="none" stroke="#7ed9b3" stroke-width="2.5" points="60.0,380.8 86.5,380.3 113.0,380.1 139.5,380.1 166.0,380.4 192.5,380.9 219.0,381.4 245.5,381.8 272.0,382.0 298.5,381.9 325.0,381.5 351.5,381.0"/><text x="60" y="462" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">TEMPERATURE</text>
+      <text x="353" y="462" fill="#f4bd78" font-family="Arial,sans-serif" font-size="17" text-anchor="end">43°C</text>
+      <line x1="60" y1="530" x2="353" y2="530" stroke="#30424c"/><polyline fill="none" stroke="#f4bd78" stroke-width="2.5" points="60.0,506.4 86.5,505.9 113.0,505.8 139.5,505.8 166.0,506.0 192.5,506.4 219.0,506.8 245.5,507.1 272.0,507.3 298.5,507.1 325.0,506.9 351.5,506.5"/><rect x="393" y="124" width="333" height="476" rx="10" fill="#18252e" stroke="#314550"/>
+    <text x="413" y="160" fill="#dce9ef" font-family="Arial,sans-serif" font-size="22" font-weight="700">node-02</text>
+    <text x="413" y="184" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="13">worker-02</text>
+    <rect x="618" y="141" width="88" height="28" rx="14" fill="#f0bf62" fill-opacity="0.15"/>
+    <text x="662" y="160" fill="#f0bf62" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">WARNING</text><text x="413" y="222" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">CPU</text>
+      <text x="706" y="222" fill="#69b6ff" font-family="Arial,sans-serif" font-size="17" text-anchor="end">88%</text>
+      <line x1="413" y1="290" x2="706" y2="290" stroke="#30424c"/><polyline fill="none" stroke="#69b6ff" stroke-width="2.5" points="413.0,243.8 439.5,243.4 466.0,243.6 492.5,244.2 519.0,244.9 545.5,245.8 572.0,246.3 598.5,246.4 625.0,246.2 651.5,245.6 678.0,244.8 704.5,244.0"/><text x="413" y="342" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">MEMORY</text>
+      <text x="706" y="342" fill="#7ed9b3" font-family="Arial,sans-serif" font-size="17" text-anchor="end">62%</text>
+      <line x1="413" y1="410" x2="706" y2="410" stroke="#30424c"/><polyline fill="none" stroke="#7ed9b3" stroke-width="2.5" points="413.0,376.9 439.5,376.6 466.0,376.8 492.5,377.1 519.0,377.6 545.5,378.1 572.0,378.6 598.5,378.6 625.0,378.4 651.5,378.1 678.0,377.5 704.5,377.0"/><text x="413" y="462" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">TEMPERATURE</text>
+      <text x="706" y="462" fill="#f4bd78" font-family="Arial,sans-serif" font-size="17" text-anchor="end">59°C</text>
+      <line x1="413" y1="530" x2="706" y2="530" stroke="#30424c"/><polyline fill="none" stroke="#f4bd78" stroke-width="2.5" points="413.0,498.4 439.5,498.3 466.0,498.3 492.5,498.6 519.0,499.0 545.5,499.4 572.0,499.6 598.5,499.8 625.0,499.6 651.5,499.3 678.0,498.9 704.5,498.5"/><rect x="746" y="124" width="333" height="476" rx="10" fill="#18252e" stroke="#314550"/>
+    <text x="766" y="160" fill="#dce9ef" font-family="Arial,sans-serif" font-size="22" font-weight="700">node-03</text>
+    <text x="766" y="184" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="13">worker-03</text>
+    <rect x="971" y="141" width="88" height="28" rx="14" fill="#f06b6b" fill-opacity="0.15"/>
+    <text x="1015" y="160" fill="#f06b6b" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">CRITICAL</text><text x="766" y="222" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">CPU</text>
+      <text x="1059" y="222" fill="#69b6ff" font-family="Arial,sans-serif" font-size="17" text-anchor="end">96%</text>
+      <line x1="766" y1="290" x2="1059" y2="290" stroke="#30424c"/><polyline fill="none" stroke="#69b6ff" stroke-width="2.5" points="766.0,240.0 792.5,240.3 819.0,240.9 845.5,241.7 872.0,242.4 898.5,242.9 925.0,242.9 951.5,242.6 978.0,241.8 1004.5,241.1 1031.0,240.3 1057.5,240.0"/><text x="766" y="342" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">MEMORY</text>
+      <text x="1059" y="342" fill="#7ed9b3" font-family="Arial,sans-serif" font-size="17" text-anchor="end">73%</text>
+      <line x1="766" y1="410" x2="1059" y2="410" stroke="#30424c"/><polyline fill="none" stroke="#7ed9b3" stroke-width="2.5" points="766.0,371.5 792.5,371.6 819.0,372.1 845.5,372.6 872.0,373.1 898.5,373.4 925.0,373.4 951.5,373.2 978.0,372.8 1004.5,372.2 1031.0,371.8 1057.5,371.5"/><text x="766" y="462" fill="#8ba6b2" font-family="Arial,sans-serif" font-size="12">TEMPERATURE</text>
+      <text x="1059" y="462" fill="#f4bd78" font-family="Arial,sans-serif" font-size="17" text-anchor="end">82°C</text>
+      <line x1="766" y1="530" x2="1059" y2="530" stroke="#30424c"/><polyline fill="none" stroke="#f4bd78" stroke-width="2.5" points="766.0,487.0 792.5,487.1 819.0,487.4 845.5,487.9 872.0,488.2 898.5,488.4 925.0,488.4 951.5,488.3 978.0,487.9 1004.5,487.5 1031.0,487.2 1057.5,487.0"/><line x1="40" y1="626" x2="1080" y2="626" stroke="#2c414b"/>
+<text x="40" y="653" fill="#87a3b0" font-family="Arial,sans-serif" font-size="13">Saved frame → Unity quick charts    |    same node baselines → sample exporter → OTel Collector → Prometheus → Grafana demo</text>
+</svg>
