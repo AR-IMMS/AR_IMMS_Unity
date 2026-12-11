@@ -15,7 +15,6 @@ The disposable USB test kit, APKs, imported Unity cache, and workstation-specifi
 
 ## Project documentation
 
-- [Publish to the team GitHub organization](Docs/GitHub_Publishing_Guide.md)
 - [Flow 5 local web and Quest test](Docs/Flow5_Local_Web_Quest_Test.md)
 - [Rack asset inventory and provenance](Docs/RackAssetInventory.md)
 - [Native dashboard visual contract](Docs/ServerDashboardDesign.md)
